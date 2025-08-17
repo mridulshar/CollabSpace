@@ -280,7 +280,7 @@
         const storageKey = 'studyAiChatSessions_' + loggedInUser;
 
         // --- Gemini API Configuration ---
-        const apiKey = "AIzaSyCcVcyJtG8A-aL_WlnV1WBWlZMXk9La4o8";
+        const apiKey = "";
         const apiUrl = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=' + apiKey;
 
         // --- Initialize Markdown Converter ---
