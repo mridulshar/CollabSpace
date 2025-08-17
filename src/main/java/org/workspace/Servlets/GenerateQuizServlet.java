@@ -28,7 +28,7 @@ public class GenerateQuizServlet extends HttpServlet {
 
     // --- IMPORTANT ---
     // Paste your API key from Google AI Studio here.
-    private static final String API_KEY = "AIzaSyDrHdPCS7cECI71-DgijvUXsCN2uL5GK1A"; // PASTE YOUR KEY HERE
+    private static final String API_KEY = ""; // PASTE YOUR KEY HERE
     private static final String GEMINI_API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent?key=" + API_KEY;
 
     private static final HttpClient httpClient = HttpClient.newHttpClient();
